@@ -1,8 +1,8 @@
 class BooAwake < Formula
   desc "Keep your Mac awake while an ASCII ghost floats in the terminal"
   homepage "https://github.com/blednaya-luna/boo-awake"
-  url "https://github.com/blednaya-luna/boo-awake/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "27cfbd54e9ba40f99b37b8f58815bc7e27100c80caeb0aa58b6920eaf7d6bbbf"
+  url "https://github.com/blednaya-luna/boo-awake/archive/refs/tags/v0.1.3.tar.gz"
+  sha256 "89555b9124a7b4d1aaa402e136d54d1aec5a2da6b48fc866da84bb42d1215fa5"
   license "MIT"
 
   depends_on :macos
